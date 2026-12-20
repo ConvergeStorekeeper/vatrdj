@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+bin/
+obj/
+.vs/
+.vscode/
+Thumbs.db
+.DS_Store
